@@ -1,0 +1,147 @@
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+}
+body{
+    background-color: black;
+    color: white;
+
+}
+.maintitle{
+    background: linear-gradient( 90deg,
+    rgba(42, 123, 155, 1) 0%,
+    rgba(87, 199, 133, 1) 50%,
+    rgba(237, 221, 83, 1) 100%
+);
+
+text-align: center;
+background-clip: text;
+color:transparent;
+font-size: 50px;
+}
+.parainfo{
+    text-align: center;
+    padding-top:15px;
+    font-size:15px;
+}
+section{
+    border:3px solid rgb(24, 163, 163);
+    background: linear-gradient(
+    90deg,
+    rgba(18, 11, 117, 1) 0%,
+    rgba(17, 17, 130, 1) 35%,
+    rgba(31, 87, 97, 1) 100%
+  );
+  border-radius: 30px;
+   box-shadow: -10px -20px 100px rgb(22, 22, 210);
+   margin-top: 20px;
+   width:1200px;
+   padding-left: 20px;
+   padding-top: 20px;
+   padding-bottom: 20px;
+}
+#para{
+   padding-bottom: 10px;
+}
+#githublink {
+  text-decoration: none;
+  color:black;
+  padding: 5px;
+  background-color: white;
+  border:2px solid skyblue;
+ 
+  
+}
+.navlist{
+    display: inline;
+    text-align: center;
+    padding:15px;
+  
+}
+.navtext{
+      text-decoration: none;
+      
+;
+    }
+    nav{
+        text-align: center;
+        border: 3px solid aqua;
+          background-color: #78d0ff;
+         width: 500px;
+  border-radius: 50px;
+  margin:10px auto;
+  
+}
+.navunlist {
+  padding: 15px;
+}
+.sectiontitle{
+     background: linear-gradient(
+    90deg,
+    rgba(143, 128, 53, 1) 0%,
+    rgba(45, 95, 155, 1) 28%,
+    rgba(160, 253, 29, 1) 50%,
+    rgba(69, 121, 252, 1) 100%
+  );
+  background-clip: text;
+  color: transparent;
+}
+.Learning{
+  color: yellow;
+  border-radius: 10px;
+}
+.tech{
+   color: yellow;
+   border-radius:10px ;
+}
+.box-container{
+  display:flex;
+  gap:10px;
+}
+.pro{
+  display:flex;
+  gap:10px;
+}
+.list{
+  text-decoration: none;
+}
+.listo{
+  text-decoration: none;
+}
+footer{
+  border:3px solid rgb(24, 163, 163);
+    background: linear-gradient(
+    90deg,
+    rgba(18, 11, 117, 1) 0%,
+    rgba(17, 17, 130, 1) 35%,
+    rgba(31, 87, 97, 1) 100%);
+  border-radius: 30px;
+   box-shadow: -10px -20px 100px rgb(22, 22, 210);
+   margin-top: 20px;
+   width:1200px;
+   padding-left: 20px;
+   padding-top: 20px;
+   padding-bottom: 20px;
+    
+
+
+}.a{
+  color:white;
+}
+
+
+
+
+
+   
+ 
+
+
+
+
+
+
+
+
+
